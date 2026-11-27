@@ -1,0 +1,28 @@
+{
+  "mode": "paper",
+  "capital": 100,
+  "allocations": {
+    "momentum": 15,
+    "mean_reversion": 15,
+    "breakout": 15,
+    "rsi": 15,
+    "macd": 15,
+    "vwap": 10,
+    "options_momentum": 10,
+    "cash": 5
+  },
+  "risk": {
+    "max_position_pct": 0.15,
+    "max_ticker_pct": 0.2,
+    "daily_loss_pct": 0.05,
+    "weekly_loss_pct": 0.1,
+    "drawdown_pct": 0.15
+  },
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "TQQQ",
+    "SOXL"
+  ]
+}
