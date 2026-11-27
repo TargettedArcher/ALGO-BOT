@@ -1,0 +1,2 @@
+# ALGO-BOT
+Trading bot
